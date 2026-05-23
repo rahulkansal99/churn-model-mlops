@@ -1,0 +1,11 @@
+# Private keys
+*.ppk
+
+# Video files
+*.mp4
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model binary (large file)
+*.joblib
